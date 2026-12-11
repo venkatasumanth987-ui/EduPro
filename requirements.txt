@@ -1,0 +1,15 @@
+code requirements.txt
+pandas
+numpy
+scikit-learn
+scipy
+matplotlib
+seaborn
+plotly
+streamlit
+fastapi
+uvicorn
+openpyxl
+joblib
+jupyter
+ipykernel

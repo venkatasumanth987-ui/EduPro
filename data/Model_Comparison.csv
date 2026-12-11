@@ -1,0 +1,3 @@
+Algorithm,Silhouette Score,Davies-Bouldin Index,Calinski-Harabasz Score
+K-Means,0.2965218470672948,1.1257038043038496,1024.350238142244
+Hierarchical Clustering,0.2950796427346372,1.1352178660349386,1022.3916941110654

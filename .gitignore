@@ -1,0 +1,39 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Sensitive information
+.env
+.env.*
+secrets.toml
+*.pem
+*.key
+
+# Original datasets and private data
+data/*.xlsx
+data/*.xls
+
+# Backup files
+*.zip
+app_backup.py
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+# AI development tools
+.agents/
+.claude/
+.openai/
+
+# Additional temporary files
+node_modules/
+*.joblib.bak
