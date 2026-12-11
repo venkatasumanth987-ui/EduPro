@@ -2,6 +2,8 @@
 
 **Transforming educational data into meaningful learner insights and personalized course discovery through Machine Learning.**
 
+> The hosted demo showcases the EduPro interface and sample insights. The repository contains the data-integrated Python application and recommendation engine; live backend deployment is separate.
+
 <p align="center">
   <a href="https://edupro-learner-intelligence.divinecoral5.chatgpt.site/">
     <img src="https://img.shields.io/badge/EXPLORE_LIVE_DEMO-C1121F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/>
@@ -11,8 +13,6 @@
     <img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-D4AF37?style=for-the-badge&logo=github&logoColor=black" alt="Source Code"/>
   </a>
 </p>
-
-> The hosted demo showcases the EduPro interface and sample insights. The repository contains the data-integrated Python application and recommendation engine; live backend deployment is separate.
 
 ## About the Project
 
