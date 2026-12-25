@@ -2,29 +2,20 @@
 
 **Which course should a learner take next?** EduPro uses enrollment history to group learners, rank courses they have yet to take and explain each suggestion.
 
-![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-26354F?style=for-the-badge&logo=streamlit&logoColor=white)](https://edupro-learner-intelligence.divinecoral5.chatgpt.site/)
+[![Read Paper](https://img.shields.io/badge/Read_Paper-57418B?style=for-the-badge&logo=readthedocs&logoColor=white)](reports/EduPro_IEEE_Research_Paper.pdf)
+[![Download PDF](https://img.shields.io/badge/Download_PDF-374151?style=for-the-badge&logo=github&logoColor=white)](https://github.com/venkatasumanth987-ui/EduPro/raw/refs/heads/main/reports/EduPro_IEEE_Research_Paper.pdf)
+[![View on Zenodo](https://img.shields.io/badge/View_on_Zenodo-1565A7?style=for-the-badge&logo=zenodo&logoColor=white)](https://zenodo.org/records/25629862)
 
-## 🌐 Live Demo
+## Research paper
 
-[![EduPro Live Demo](https://img.shields.io/badge/EduPro-Live_Demo-gold?style=for-the-badge&logo=googlechrome&logoColor=white)](https://edupro-learner-intelligence.divinecoral5.chatgpt.site/)
+**[EduPro: Learner Segmentation and Chronological Evaluation of Top-Five Course Recommendations](reports/EduPro_IEEE_Research_Paper.pdf)**  
+Boddapati Venkata Sumanth · 3 pages · 25 December 2026 · [DOI 10.5281/zenodo.25629862](https://doi.org/10.5281/zenodo.25629862)
 
-**Live Website:** [Explore EduPro](https://edupro-learner-intelligence.divinecoral5.chatgpt.site/)
+Of 791 returning learners, 160 enrolled in at least one course on the hybrid list and 151 did so on the popularity list. The 1.14 percentage point difference was too uncertain to establish which ranking worked better.
 
 > [!NOTE]
 > The hosted demo shows the interface and sample insights. Run the Streamlit app locally to explore the repository data and generate recommendations with the Python engine.
-
-## 📄 Research Report
-
-[![Read the report](https://img.shields.io/badge/Research_Report-Read_PDF-12645B?style=for-the-badge&logo=readthedocs&logoColor=white)](reports/EduPro_IEEE_Research_Paper.pdf)
-
-**[EduPro: Learner Segmentation and Chronological Evaluation of Top-Five Course Recommendations](reports/EduPro_IEEE_Research_Paper.pdf)** · Boddapati Venkata Sumanth · 3 pages
-
-[Zenodo DOI: 10.5281/zenodo.25629862](https://doi.org/10.5281/zenodo.25629862)
-
-Among 791 returning learners, the hybrid list matched a later enrollment for 160 learners and the popularity list for 151. The report examines how much uncertainty surrounds that difference.
 
 ## 🎥 Video Walkthroughs
 
@@ -55,10 +46,13 @@ The full analysis identified **2,410 limited-history learners** and **590 active
 
 | View | What to explore |
 | --- | --- |
-| Learner explorer | Select a learner and review their spending, course levels and subject choices. |
-| Cluster visualization | Compare the two-dimensional PCA projection with the three-dimensional behavior view. |
+| Overview | Review enrollment totals and offline hit rates. |
+| Dataset Analytics | Explore course and enrollment distributions. |
+| Learner Explorer | Select a learner and review their spending, course levels and subject choices. |
+| Learner Segmentation | Compare the two-dimensional PCA projection with the three-dimensional behavior view. |
 | Recommendations | Rank unseen courses and filter the list by subject or level. |
-| Segment comparison | Compare enrollment counts, breadth of interests and spending across groups. |
+| Segment Comparison | Compare enrollment counts, breadth of interests and spending across groups. |
+| Model Performance | Compare clustering diagnostics and ranking metrics. |
 
 ## Three Questions to Try
 
@@ -83,7 +77,7 @@ The full analysis identified **2,410 limited-history learners** and **590 active
 | Hit rate@5 | 20.23% | 19.09% |
 | Mean reciprocal rank@5 | 0.0999 | 0.0948 |
 
-The personalized list matched at least one later enrollment for **160 of 791 learners**, compared with **151** for the baseline. The difference is **1.14 percentage points**, or **5.96% relative improvement** in offline hit rate.
+The personalized list matched at least one later enrollment for **160 of 791 learners**, compared with **151** for the baseline. The difference is **1.14 percentage points**, or **5.96% relative to the baseline**. The approximate 95% interval for the paired difference spans −2.43 to +4.70 percentage points (exact McNemar p = 0.578).
 
 ## Technology Stack
 
@@ -96,7 +90,7 @@ The personalized list matched at least one later enrollment for **160 of 791 lea
 
 ## Run Locally
 
-Use Python 3.12 and Git. Run these commands in a fresh virtual environment.
+Use Python 3.12 and Git. Run the commands below in a fresh virtual environment.
 
 ```bash
 git clone https://github.com/venkatasumanth987-ui/EduPro.git
@@ -107,6 +101,17 @@ python -m streamlit run app.py
 
 Open the local URL printed in the terminal, usually [localhost:8501](http://localhost:8501). Press **Ctrl+C** to stop the server.
 
+### Full project setup
+
+For the notebooks and the FastAPI web interface, install the full dependency list from the repository root.
+
+```bash
+python -m pip install -r requirements.txt
+python -m uvicorn backend.main:app --reload
+```
+
+Open [the web interface](http://127.0.0.1:8000/) or [the API documentation](http://127.0.0.1:8000/docs).
+
 ## Repository Guide
 
 | File or folder | Purpose |
@@ -114,6 +119,7 @@ Open the local URL printed in the terminal, usually [localhost:8501](http://loca
 | [reports](reports/) | Three-page research report with methods, results and references |
 | [videos](videos/) | Project walkthrough and Unified Mentor internship reflection |
 | [app.py](app.py) | Streamlit dashboard |
+| [requirements.txt](requirements.txt) | Full project dependencies |
 | [notebooks](notebooks/) | Exploratory analysis and model development |
 | [data](data/) | Learner profiles, cluster outputs and evaluation tables |
 | [models](models/) | Saved preprocessing, clustering and PCA artifacts |
@@ -128,4 +134,4 @@ A randomized pilot could measure whether suggestions improve actual enrollment a
 
 ---
 
-**[B Venkata Sumanth](https://github.com/venkatasumanth987-ui)** · Unified Mentor internship · [Explore the APL Logistics project](https://github.com/venkatasumanth987-ui/apl-logistics-dashboard)
+**[Boddapati Venkata Sumanth](https://github.com/venkatasumanth987-ui)** · Unified Mentor internship · [Explore the APL Logistics project](https://github.com/venkatasumanth987-ui/apl-logistics-dashboard)
