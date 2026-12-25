@@ -1,18 +1,15 @@
 # EduPro — Student Intelligence & Personalized Learning
 
-**Transforming educational data into meaningful learner insights and personalized course discovery through Machine Learning.**
+[**Explore the live demo**](https://edupro-learner-intelligence.divinecoral5.chatgpt.site/) · [Recommendation code](src/recommender.py) · [Evaluation results](#experimental-results)
 
-> The hosted demo showcases the EduPro interface and sample insights. The repository contains the data-integrated Python application and recommendation engine; live backend deployment is separate.
+How often does a list of five suggestions include a course the learner later enrolls in? In an offline test with 791 learners, the personalized list matched at least one later enrollment for **160 learners**, compared with **151** for the popularity baseline.
 
-<p align="center">
-  <a href="https://edupro-learner-intelligence.divinecoral5.chatgpt.site/">
-    <img src="https://img.shields.io/badge/EXPLORE_LIVE_DEMO-C1121F?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Demo"/>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/venkatasumanth987-ui/EduPro-Student-Intelligence">
-    <img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-D4AF37?style=for-the-badge&logo=github&logoColor=black" alt="Source Code"/>
-  </a>
-</p>
+| Watch on YouTube | What the video covers |
+| --- | --- |
+| [EduPro project walkthrough](https://youtu.be/9_DIBxf3OEc) | How learner profiles, course similarity and enrollment history shape the top five suggestions. |
+| [Internship experience](https://youtu.be/OoByWaLL6MQ) | Lessons from building and evaluating EduPro and the APL Logistics dashboard at Unified Mentor. |
+
+> The hosted demo shows the interface and sample insights. The [Streamlit app](app.py) and [Python backend](backend/main.py) in this repository run separately.
 
 ## About the Project
 
