@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 334" width="1080" height="334" font-family="Arial, sans-serif">
+<rect width="1080" height="334" rx="18" fill="#101a2c"/>
+<text x="42" y="43" fill="#c3b1ff" font-size="18" font-weight="700">EDUPRO    /    02</text>
+<text x="42" y="90" fill="#ffffff" font-size="34" font-weight="700">Learners with a match in the top five</text>
+<text x="42" y="162" fill="#ffffff" font-size="22" font-weight="400">Popularity</text>
+<rect x="272" y="141" width="537" height="26" rx="5" fill="#253655"/>
+<rect x="272" y="141" width="103" height="26" rx="5" fill="#91a6c9"/>
+<text x="834" y="163" fill="#ffffff" font-size="23" font-weight="700">151 / 791</text>
+<text x="42" y="235" fill="#ffffff" font-size="22" font-weight="400">Personalized</text>
+<rect x="272" y="214" width="537" height="26" rx="5" fill="#253655"/>
+<rect x="272" y="214" width="109" height="26" rx="5" fill="#c3b1ff"/>
+<text x="834" y="236" fill="#ffffff" font-size="23" font-weight="700">160 / 791</text>
+<text x="42" y="303" fill="#c1cee3" font-size="20" font-weight="400">Full cohort scale  /  Hit rates of 19.09% and 20.23%  /  Difference of 1.14 percentage points.</text>
+</svg>
