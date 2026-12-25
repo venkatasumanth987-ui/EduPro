@@ -7,6 +7,8 @@
 [![View on Zenodo](https://img.shields.io/badge/View_on_Zenodo-1565A7?style=for-the-badge&logo=zenodo&logoColor=white)](https://zenodo.org/records/25629862)
 [![Watch Video](https://img.shields.io/badge/Watch_Video-CC0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/9_DIBxf3OEc)
 
+[![EduPro learner dashboard entry point and enrollment statistics](https://github.com/user-attachments/assets/716ceef5-087a-48ad-9b33-0253f0ac8d34)](https://edupro-learner-intelligence.divinecoral5.chatgpt.site/)
+
 ## Research paper
 
 **[EduPro: Learner Segmentation and Chronological Evaluation of Top-Five Course Recommendations](reports/EduPro_IEEE_Research_Paper.pdf)**  
