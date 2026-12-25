@@ -16,13 +16,21 @@
 > [!NOTE]
 > The hosted demo shows the interface and sample insights. Run the Streamlit app locally to explore the repository data and generate recommendations with the Python engine.
 
+## 📄 Research Report
+
+[![Read the report](https://img.shields.io/badge/Research_Report-Read_PDF-12645B?style=for-the-badge&logo=readthedocs&logoColor=white)](reports/EduPro.pdf)
+
+**[Learner Segmentation and Top Five Course Recommendations in EduPro](reports/EduPro.pdf)** · Boddapati Venkata Sumanth · 6 pages
+
+Among 791 returning learners, the hybrid list matched a later enrollment for 160 learners and the popularity list for 151. The report examines how much uncertainty surrounds that difference.
+
 ## 🎥 Video Walkthroughs
 
 [![Watch the project video](https://img.shields.io/badge/EduPro-Project_Video-CC0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/9_DIBxf3OEc)
 [![Watch the internship video](https://img.shields.io/badge/Unified_Mentor-Internship_Experience-26354F?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/OoByWaLL6MQ)
 
-- **Project** · [Student segmentation and personalized course recommendations](https://youtu.be/9_DIBxf3OEc)
-- **Internship** · [Lessons from both projects at Unified Mentor](https://youtu.be/OoByWaLL6MQ)
+- **Project** · [Student segmentation and personalized course recommendations](https://youtu.be/9_DIBxf3OEc) · [Download MP4 (1 min)](videos/EduPro.mp4?raw=true)
+- **Internship** · [Lessons from both projects at Unified Mentor](https://youtu.be/OoByWaLL6MQ) · [Download MP4 (1 min)](videos/Internship.mp4?raw=true)
 
 ## About the Project
 
@@ -101,6 +109,8 @@ Open the local URL printed in the terminal, usually [localhost:8501](http://loca
 
 | File or folder | Purpose |
 | --- | --- |
+| [reports](reports/) | Six-page research report with methods, results and references |
+| [videos](videos/) | Project walkthrough and Unified Mentor internship reflection |
 | [app.py](app.py) | Streamlit dashboard |
 | [notebooks](notebooks/) | Exploratory analysis and model development |
 | [data](data/) | Learner profiles, cluster outputs and evaluation tables |
