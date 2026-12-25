@@ -18,9 +18,11 @@
 
 ## 📄 Research Report
 
-[![Read the report](https://img.shields.io/badge/Research_Report-Read_PDF-12645B?style=for-the-badge&logo=readthedocs&logoColor=white)](reports/EduPro.pdf)
+[![Read the report](https://img.shields.io/badge/Research_Report-Read_PDF-12645B?style=for-the-badge&logo=readthedocs&logoColor=white)](reports/EduPro_IEEE_Research_Paper.pdf)
 
-**[Learner Segmentation and Top Five Course Recommendations in EduPro](reports/EduPro.pdf)** · Boddapati Venkata Sumanth · 6 pages
+**[EduPro: Learner Segmentation and Chronological Evaluation of Top-Five Course Recommendations](reports/EduPro_IEEE_Research_Paper.pdf)** · Boddapati Venkata Sumanth · 3 pages
+
+[Zenodo DOI: 10.5281/zenodo.25629862](https://doi.org/10.5281/zenodo.25629862)
 
 Among 791 returning learners, the hybrid list matched a later enrollment for 160 learners and the popularity list for 151. The report examines how much uncertainty surrounds that difference.
 
@@ -109,7 +111,7 @@ Open the local URL printed in the terminal, usually [localhost:8501](http://loca
 
 | File or folder | Purpose |
 | --- | --- |
-| [reports](reports/) | Six-page research report with methods, results and references |
+| [reports](reports/) | Three-page research report with methods, results and references |
 | [videos](videos/) | Project walkthrough and Unified Mentor internship reflection |
 | [app.py](app.py) | Streamlit dashboard |
 | [notebooks](notebooks/) | Exploratory analysis and model development |
