@@ -2,11 +2,11 @@
 
 EduPro is a Unified Mentor project that recommends courses from a learnerâ€™s enrollment history. The dashboard shows how study patterns influence the ranking and compares recommendations with a popularity baseline.
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-26354F?style=for-the-badge&logo=streamlit&logoColor=white)](https://edupro-learner-intelligence.divinecoral5.chatgpt.site/)
-[![Read Paper](https://img.shields.io/badge/Read_Paper-57418B?style=for-the-badge&logo=readthedocs&logoColor=white)](reports/EduPro_IEEE_Research_Paper.pdf)
-[![View on Zenodo](https://img.shields.io/badge/View_on_Zenodo-1565A7?style=for-the-badge&logo=zenodo&logoColor=white)](https://zenodo.org/records/25629862)
-[![Project Video](https://img.shields.io/badge/Project_Video-CC0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/9_DIBxf3OEc)
-[![Internship Video](https://img.shields.io/badge/Internship_Video-26354F?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/OoByWaLL6MQ)
+[![Live Demo](./docs/readme/live-demo.svg)](https://edupro-learner-intelligence.divinecoral5.chatgpt.site/)
+[![Read Paper](./docs/readme/read-paper.svg)](reports/EduPro_IEEE_Research_Paper.pdf)
+[![View on Zenodo](./docs/readme/view-on-zenodo.svg)](https://zenodo.org/records/25629862)
+[![Project Video](./docs/readme/project-video.svg)](https://youtu.be/9_DIBxf3OEc)
+[![Internship Video](./docs/readme/internship-video.svg)](https://youtu.be/OoByWaLL6MQ)
 
 [![EduPro learner dashboard entry point and enrollment statistics](https://github.com/user-attachments/assets/716ceef5-087a-48ad-9b33-0253f0ac8d34)](https://edupro-learner-intelligence.divinecoral5.chatgpt.site/)
 
