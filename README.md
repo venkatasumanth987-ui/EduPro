@@ -1,6 +1,6 @@
 # EduPro | Student Segmentation and Personalized Learning
 
-EduPro is a Unified Mentor project that recommends courses from a learner’s enrollment history. The dashboard shows how study patterns influence the ranking and compares recommendations with a popularity baseline.
+EduPro is a Unified Mentor project that recommends courses from a learnerâ€™s enrollment history. The dashboard shows how study patterns influence the ranking and compares recommendations with a popularity baseline.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-26354F?style=for-the-badge&logo=streamlit&logoColor=white)](https://edupro-learner-intelligence.divinecoral5.chatgpt.site/)
 [![Read Paper](https://img.shields.io/badge/Read_Paper-57418B?style=for-the-badge&logo=readthedocs&logoColor=white)](reports/EduPro_IEEE_Research_Paper.pdf)
@@ -20,13 +20,13 @@ A popular course may repeat material a learner has already studied. EduPro remov
 
 Use Learner Explorer to review subjects, course levels and spending. The model groups learners using 20 features. For returning learners it combines content similarity, the behavior of up to 30 peers, popularity within the segment and course ratings.
 
-![How a returning learner gets a shortlist](./docs/readme/figure-1.svg)
+![Student segmentation dashboard](./docs/readme/student-segmentation-dashboard.png)
 
 ### 2. Check the recommendations
 
 The evaluation uses earlier activity to predict later enrollments. A hit means at least one of five suggestions matched a later choice. Personalization produced nine more hits across 791 learners. The uncertainty is too large to conclude that it reliably improves the hit rate.
 
-![Learners with a match in the top five](./docs/readme/figure-2.svg)
+![Model performance and evaluation metrics](./docs/readme/model-performance-and-evaluation-metrics.png)
 
 ## Languages and tools
 
@@ -41,12 +41,12 @@ The evaluation uses earlier activity to predict later enrollments. A hit means a
 
 ```text
 EduPro/
-├── app.py                Streamlit dashboard
-├── src/recommender.py    Candidate filtering and scoring
-├── data/                 Profiles and evaluation tables
-├── models/               Preprocessing and clustering artifacts
-├── backend/              FastAPI application
-└── frontend/             Web interface
+â”œâ”€â”€ app.py                Streamlit dashboard
+â”œâ”€â”€ src/recommender.py    Candidate filtering and scoring
+â”œâ”€â”€ data/                 Profiles and evaluation tables
+â”œâ”€â”€ models/               Preprocessing and clustering artifacts
+â”œâ”€â”€ backend/              FastAPI application
+â””â”€â”€ frontend/             Web interface
 ```
 
 ## Run locally
@@ -62,7 +62,7 @@ python -m streamlit run app.py
 
 ## Notes and resources
 
-For a new learner, the initial score combines global popularity (60%) with rating (40%). The [research paper](https://doi.org/10.5281/zenodo.25629862) reports a 95% interval of −2.43 to +4.70 percentage points for the hit-rate difference.
+For a new learner, the initial score combines global popularity (60%) with rating (40%). The [research paper](https://doi.org/10.5281/zenodo.25629862) reports a 95% interval of âˆ’2.43 to +4.70 percentage points for the hit-rate difference.
 
 Download the [project video](videos/EduPro.mp4?raw=true) or [internship reflection](videos/Internship.mp4?raw=true).
 
